@@ -1,0 +1,58 @@
+# Environment & Secret Configuration
+.env
+.env.*
+!.env.example
+*.local
+config/secrets.php
+config/*.local.php
+*.pem
+*.key
+
+# Dependencies
+node_modules/
+vendor/
+
+# Logs & Temporary Files
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+*.cache
+error_log
+php_errorlog
+
+# Cache & Runtime Data
+cache/
+tmp/
+temp/
+sessions/
+storage/logs/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Build / Coverage / Test artifacts
+dist/
+build/
+coverage/
+.phpunit.result.cache
+composer.phar
